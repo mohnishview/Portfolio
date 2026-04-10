@@ -65,8 +65,18 @@ export default function Resume() {
     }
   ];
 
-  // Merge into one flow
-  const unifiedFlow = [...liveProjects, ...workExperience];
+  type ExperienceItem = {
+    title: string;
+    role: string;
+    date: string;
+    desc: string;
+    tags: string[];
+    type: string;
+    link?: string;
+  };
+
+  // Merge into one explicitly typed flow
+  const unifiedFlow: ExperienceItem[] = [...liveProjects, ...workExperience];
 
   const education = [
     { degree: "Google UI/UX Design Professional Certificate", school: "Online", score: "91.75%", desc: "Specialized in user-centered design processes, including personas, journey maps, and usability testing.", year: "2024" },
