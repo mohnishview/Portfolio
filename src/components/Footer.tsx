@@ -2,7 +2,7 @@ export default function Footer() {
   return (
     <footer className="w-full py-24 px-8 md:px-24 bg-black border-t border-white/5 flex flex-col items-center justify-center relative z-20">
       <div className="max-w-4xl w-full text-center">
-        <h2 className="text-3xl md:text-5xl font-bold mb-10 tracking-tight">Let's craft something amazing.</h2>
+        <h2 className="text-3xl md:text-5xl font-bold mb-10 tracking-tight">Let&apos;s craft something amazing.</h2>
         <div className="flex flex-wrap justify-center gap-4 mb-16">
           <a href="mailto:mohnishwork95@gmail.com" className="flex items-center gap-3 px-6 py-3 bg-white text-black font-semibold rounded-full hover:scale-105 transition-transform duration-300">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
